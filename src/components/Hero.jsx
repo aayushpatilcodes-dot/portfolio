@@ -70,9 +70,9 @@ function Portrait() {
               sizes="(min-width: 1024px) 400px, 80vw"
               alt="Portrait of Aayush Patil smiling, wearing a white shirt"
               width="800"
-              height="1067"
+              height="1000"
               fetchPriority="high"
-              className="h-full w-full object-cover object-[50%_25%]"
+              className="h-full w-full object-cover object-[50%_30%]"
             />
           </picture>
           {/* scan-line accent */}
