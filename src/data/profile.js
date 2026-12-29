@@ -37,7 +37,7 @@ export const navItems = [
 
 export const about = {
   paragraphs: [
-    'I’m a final-year Artificial Intelligence & Machine Learning undergraduate at SIES Graduate School of Technology, Mumbai, with a CGPA of 8.1/10. My foundation is Python, data structures & algorithms and applied machine learning — and most of what I know, I learned by building.',
+    'I’m a final-year Artificial Intelligence & Machine Learning undergraduate at SIES Graduate School of Technology, Mumbai, with a CGPA of 8.2/10. My foundation is Python, data structures & algorithms and applied machine learning — and most of what I know, I learned by building.',
     'Through national-level competitions I’ve worked on real hardware and real constraints: computer-vision modules for a Smart India Hackathon 2025 finalist drone system, and terrain detection with YOLOv8 and DINOv2 for an autonomous drone in ISRO’s IRoC-U 2026 challenge, running on a Jetson Orin Nano inside a ROS 2 pipeline.',
     'Lately my focus is Generative AI. I built a document-grounded network-support assistant with hybrid retrieval, source citations and an evaluation benchmark, because I care less about demos that look clever and more about answers you can verify.',
     'I’m looking for an AI Engineer role where I can help ship reliable, production-ready Generative AI and computer-vision systems — and keep learning quickly alongside a strong team.',
@@ -48,7 +48,7 @@ export const about = {
     { k: 'Integrated', v: 'Models are one component; the system around them is what ships.' },
   ],
   stats: [
-    { value: '8.1', unit: '/10', label: 'CGPA, B.E. AI & ML' },
+    { value: '8.2', unit: '/10', label: 'CGPA, B.E. AI & ML' },
     { value: '2', unit: '', label: 'National-level challenges, SIH & ISRO' },
     { value: '1st', unit: '', label: 'Place, Cognition 2026 project competition' },
   ],
@@ -165,7 +165,7 @@ export const education = [
     period: 'Jul 2024 — 2027',
     school: 'SIES Graduate School of Technology, Mumbai',
     degree: 'B.E. — Artificial Intelligence & Machine Learning (Full Time)',
-    score: 'CGPA 8.1 / 10',
+    score: 'CGPA 8.2 / 10',
     detail: 'Relevant coursework: Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks, Machine Learning.',
     current: true,
   },

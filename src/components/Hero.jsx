@@ -93,7 +93,7 @@ function Portrait() {
       {/* floating credential chips */}
       <FloatChip className="-left-6 top-[16%] sm:-left-14" delay={0.9} icon={Trophy} label="SIH 2025" sub="Finalist" />
       <FloatChip className="-right-4 top-[46%] sm:-right-12" delay={1.05} icon={Drone} label="ISRO IRoC-U" sub="2026" tone="lav" />
-      <FloatChip className="-left-3 bottom-[14%] sm:-left-10" delay={1.2} icon={GraduationCap} label="CGPA 8.1" sub="B.E. AI & ML" tone="cyan" />
+      <FloatChip className="-left-3 bottom-[14%] sm:-left-10" delay={1.2} icon={GraduationCap} label="CGPA 8.2" sub="B.E. AI & ML" tone="cyan" />
     </div>
   )
 }
