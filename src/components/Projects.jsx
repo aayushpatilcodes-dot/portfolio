@@ -16,7 +16,7 @@ const TONE = {
 }
 
 // Bento placement on a 12-column grid (lg+)
-const LAYOUT = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-4', 'lg:col-span-4', 'sm:col-span-2 lg:col-span-4']
+const LAYOUT = ['lg:col-span-7', 'lg:col-span-5', 'lg:col-span-5', 'lg:col-span-7']
 
 function ProjectCard({ p, index, onOpen }) {
   const large = index < 2
@@ -208,9 +208,9 @@ export default function Projects() {
           <SectionHeader
             id="projects"
             eyebrow="Featured projects"
-            title="Five builds, from"
+            title="Four builds, from"
             accent="retrieval to rotorcraft."
-            lead="Generative AI, computer vision on the edge, agentic workflows and full-stack geospatial software — each one live to try in your browser, with the code on GitHub."
+            lead="Generative AI, computer vision on the edge and full-stack geospatial software — each one live to try in your browser, with the code on GitHub."
           />
           <Reveal delay={0.15}>
             <a href="https://github.com/aayushpatilcodes-dot" target="_blank" rel="noreferrer" className="btn-ghost shrink-0">

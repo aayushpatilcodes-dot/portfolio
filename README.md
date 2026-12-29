@@ -8,7 +8,7 @@ Personal portfolio of **Aayush Dinesh Patil**, final-year B.E. (Artificial Intel
 
 - Light, futuristic design system: pearl-white surfaces, muted electric blue, lavender and cyan accents, glass cards with gradient hairline borders
 - Animated hero with a canvas "neural field", rotating focus areas and floating credential chips
-- Bento grid of five featured projects, each with its own hand-drawn SVG cover and an accessible case-study dialog
+- Bento grid of four featured projects, each with its own hand-drawn SVG cover and an accessible case-study dialog
 - A live demo for every project, running fully in the browser (see [Live demos](#live-demos))
 - Sticky glass navbar with an animated active-section indicator and a mobile menu
 - Achievements, certifications, education and internship timelines
@@ -44,7 +44,7 @@ Personal portfolio of **Aayush Dinesh Patil**, final-year B.E. (Artificial Intel
 │   └── 404.html
 └── src/
     ├── data/profile.js            # Profile, skills, achievements, education (from the résumé)
-    ├── data/projects.js           # The five featured projects (from each repository)
+    ├── data/projects.js           # The four featured projects (from each repository)
     ├── components/                # Navbar, Hero, About, Skills, Projects, Achievements, Education, Contact, Footer
     ├── demos/                     # Live demo code
     ├── App.jsx
@@ -91,10 +91,9 @@ GitHub Pages serves static files only, so each demo runs the core of its project
 | `demos/rag/` | PDF parsing, BM25 search, refusal of off-topic questions, page citations | Vector search, FastAPI backend |
 | `demos/iroc/` | The trained YOLOv8s terrain model on photos or camera | DINOv2 check, ROS 2, SLAM |
 | `demos/sih/` | YOLOv8n person detection and the 3×3 density map | Age and gender classifiers |
-| `demos/meet/` | Action-item extraction (rules), tracking and the reminder sweep | Real email |
 | `demos/earth/` | Projects, polygon drawing, area and metric charts | Sign-in, FastAPI, PostGIS |
 
-The RAG and meeting demos can also call an LLM with the visitor's own Groq key. The key stays in the tab. Never commit a key to this repository: everything here is public.
+The RAG demo can also call an LLM with the visitor's own Groq key. The key stays in the tab. Never commit a key to this repository: everything here is public.
 
 The models in `public/demo-assets/models/` are ONNX exports (640 px, weights stored as float16) of `models/best.pt` from IROC-2026 and of Ultralytics' pretrained `yolov8n.pt`. Ultralytics YOLOv8 is licensed under AGPL-3.0.
 
@@ -103,5 +102,4 @@ The models in `public/demo-assets/models/` are ONNX exports (640 px, weights sto
 - [network-support-assistant](https://github.com/aayushpatilcodes-dot/network-support-assistant): document-grounded RAG assistant with hybrid retrieval and citations
 - [IROC-2026](https://github.com/aayushpatilcodes-dot/IROC-2026): YOLOv8 + DINOv2 terrain perception for an autonomous drone (ISRO IRoC-U 2026)
 - [SIH-2025](https://github.com/aayushpatilcodes-dot/SIH-2025): real-time crowd intelligence for a fog-screen drone (Smart India Hackathon 2025 Finalist)
-- [ai-meeting-followup-agent](https://github.com/aayushpatilcodes-dot/ai-meeting-followup-agent): LLM agent that extracts action items and follows up
 - [darukaa-earth](https://github.com/aayushpatilcodes-dot/darukaa-earth): full-stack geospatial platform for carbon & biodiversity projects

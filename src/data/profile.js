@@ -1,5 +1,5 @@
 // Every fact on this page comes from the resume (public/Aayush_Patil_AI_Engineer_Resume.pdf)
-// or from the five featured GitHub repositories. Keep it that way when editing.
+// or from the featured GitHub repositories. Keep it that way when editing.
 
 export const profile = {
   name: 'Aayush Dinesh Patil',
@@ -17,7 +17,6 @@ export const profile = {
     'retrieval-augmented generation',
     'real-time computer vision',
     'autonomous drone perception',
-    'agentic LLM workflows',
     'production-ready AI services',
   ],
   intro:
