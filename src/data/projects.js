@@ -1,6 +1,7 @@
 // The five featured projects. Descriptions were written from each repository's README and
 // source code; nothing here should claim more than the repository shows.
-// No repository has a verified public demo, so `demo` is left null on purpose.
+// `demo` is a page of this site that runs the project's core in the browser (see src/demos/);
+// `demoNote` says plainly how that page differs from the full project.
 
 const GH = 'https://github.com/aayushpatilcodes-dot'
 
@@ -9,7 +10,9 @@ export const projects = [
     id: 'rag',
     repo: 'network-support-assistant',
     url: `${GH}/network-support-assistant`,
-    demo: null,
+    demo: 'demos/rag/',
+    demoNote:
+      'This page runs the project’s keyword search (BM25) on a short sample manual, refuses questions the manual does not cover, and links each source to its page. The full project also uses vector search and a FastAPI backend.',
     name: 'Network Support Assistant',
     tagline: 'Document-grounded RAG for network troubleshooting',
     category: 'Generative AI · RAG',
@@ -40,7 +43,9 @@ export const projects = [
     id: 'iroc',
     repo: 'IROC-2026',
     url: `${GH}/IROC-2026`,
-    demo: null,
+    demo: 'demos/iroc/',
+    demoNote:
+      'This page runs the trained YOLOv8s model from the repository on field test photos or your camera. The DINOv2 check and the ROS 2 and SLAM steps need the drone’s computer and are not included.',
     name: 'ASCEND Drone Vision',
     tagline: 'Autonomous drone perception · ISRO IRoC-U 2026',
     category: 'Computer Vision · Robotics',
@@ -71,7 +76,9 @@ export const projects = [
     id: 'sih',
     repo: 'SIH-2025',
     url: `${GH}/SIH-2025`,
-    demo: null,
+    demo: 'demos/sih/',
+    demoNote:
+      'This page runs person detection and the 3×3 density map on sample crowds or your camera. It uses the smaller YOLOv8n model so it works in a browser. The age and gender estimates are not included.',
     name: 'Fog Screen Drone — Crowd Intelligence',
     tagline: 'Smart India Hackathon 2025 Finalist',
     category: 'Computer Vision · Embedded AI',
@@ -94,7 +101,9 @@ export const projects = [
     id: 'meet',
     repo: 'ai-meeting-followup-agent',
     url: `${GH}/ai-meeting-followup-agent`,
-    demo: null,
+    demo: 'demos/meet/',
+    demoNote:
+      'This page finds action items with simple rules, or with an LLM if you add your own Groq key, and then follows up on them. Data is saved only in your browser.',
     name: 'AI Meeting & Follow-Up Agent',
     tagline: 'Agentic AI · InnovaHack Chapter 1',
     category: 'Agentic AI · LLM',
@@ -117,7 +126,9 @@ export const projects = [
     id: 'earth',
     repo: 'darukaa-earth',
     url: `${GH}/darukaa-earth`,
-    demo: null,
+    demo: 'demos/earth/',
+    demoNote:
+      'This page lets you create projects, draw sites and see their metrics. Data is saved only in your browser, and the metrics are simulated. The full project adds sign-in, a FastAPI backend and PostGIS.',
     name: 'Darukaa.Earth',
     tagline: 'Geospatial analytics for carbon & biodiversity projects',
     category: 'Full-Stack · Geospatial',

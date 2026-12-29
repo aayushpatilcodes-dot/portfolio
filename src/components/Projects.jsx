@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Check, X, ExternalLink } from 'lucide-react'
+import { ArrowUpRight, Check, Play, X, ExternalLink } from 'lucide-react'
 import { projects } from '../data/projects'
 import ProjectVisual from './ProjectVisual'
 import { GithubIcon, Reveal, Section, SectionHeader } from './ui'
+
+const BASE = import.meta.env.BASE_URL
 
 const TONE = {
   blue: 'text-azure bg-azure-soft',
@@ -62,8 +64,11 @@ function ProjectCard({ p, index, onOpen }) {
             )}
           </ul>
 
-          <div className="mt-auto flex items-center gap-2 pt-6">
-            <button type="button" onClick={() => onOpen(p)} className="btn-primary px-4! py-2.5! text-[13px]!" aria-haspopup="dialog">
+          <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
+            <a href={`${BASE}${p.demo}`} className="btn-primary px-4! py-2.5! text-[13px]!">
+              <Play size={14} /> Live demo<span className="sr-only">: {p.name}</span>
+            </a>
+            <button type="button" onClick={() => onOpen(p)} className="btn-ghost px-4! py-2.5! text-[13px]!" aria-haspopup="dialog">
               Case study<span className="sr-only">: {p.name}</span> <ArrowUpRight size={15} />
             </button>
             <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost px-4! py-2.5! text-[13px]!" >
@@ -182,12 +187,10 @@ function ProjectDialog({ p, onClose }) {
           </ul>
 
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href={p.url} target="_blank" rel="noreferrer" className="btn-primary">
+            <a href={`${BASE}${p.demo}`} className="btn-primary"><Play size={15} /> Live demo</a>
+            <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost">
               <GithubIcon className="h-4 w-4" /> View repository <ExternalLink size={14} />
             </a>
-            {p.demo && (
-              <a href={p.demo} target="_blank" rel="noreferrer" className="btn-ghost">Live demo <ArrowUpRight size={15} /></a>
-            )}
           </div>
         </div>
       </motion.div>
@@ -207,7 +210,7 @@ export default function Projects() {
             eyebrow="Featured projects"
             title="Five builds, from"
             accent="retrieval to rotorcraft."
-            lead="Generative AI, computer vision on the edge, agentic workflows and full-stack geospatial software — each one open on GitHub."
+            lead="Generative AI, computer vision on the edge, agentic workflows and full-stack geospatial software — each one live to try in your browser, with the code on GitHub."
           />
           <Reveal delay={0.15}>
             <a href="https://github.com/aayushpatilcodes-dot" target="_blank" rel="noreferrer" className="btn-ghost shrink-0">
