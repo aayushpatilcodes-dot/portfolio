@@ -1,4 +1,4 @@
-// The five featured projects. Descriptions were written from each repository's README and
+// The featured projects. Descriptions were written from each repository's README and
 // source code; nothing here should claim more than the repository shows.
 // `demo` is a page of this site that runs the project's core in the browser (see src/demos/);
 // `demoNote` says plainly how that page differs from the full project.
@@ -96,31 +96,6 @@ export const projects = [
       'Built as one module of a larger embedded system, integrated and tested with a multidisciplinary team',
     ],
     stack: ['Python', 'OpenCV', 'YOLOv8', 'PyTorch', 'Hugging Face Transformers', 'Raspberry Pi'],
-  },
-  {
-    id: 'meet',
-    repo: 'ai-meeting-followup-agent',
-    url: `${GH}/ai-meeting-followup-agent`,
-    demo: 'demos/meet/',
-    demoNote:
-      'This page finds action items with simple rules, or with an LLM if you add your own Groq key, and then follows up on them. Data is saved only in your browser.',
-    name: 'AI Meeting & Follow-Up Agent',
-    tagline: 'Agentic AI · InnovaHack Chapter 1',
-    category: 'Agentic AI · LLM',
-    visual: 'meet',
-    tone: 'lavender',
-    summary:
-      'Paste a meeting transcript; the agent extracts decisions and action items, assigns owners and deadlines, and keeps following up until each item is done.',
-    problem:
-      'Meetings end with decisions that nobody writes down and tasks that quietly slip. Follow-up is tedious, so it rarely happens.',
-    features: [
-      'Structured extraction with Llama 3.3 70B on Groq in JSON mode → task, owner, deadline and source decision',
-      'SQLite persistence for meetings, action items and reminder history',
-      'Deadline-driven reminder sweep that logs simulated reminders for due or overdue items on each load',
-      'Manual “send reminder now”, mark-complete and reopen controls per item',
-      'Built for the Agentic AI domain of InnovaHack Chapter 1',
-    ],
-    stack: ['Python', 'Streamlit', 'Groq API', 'Llama 3.3 70B', 'OpenAI SDK', 'SQLite'],
   },
   {
     id: 'earth',

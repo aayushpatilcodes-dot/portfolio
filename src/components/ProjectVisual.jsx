@@ -128,50 +128,6 @@ function Sih() {
   )
 }
 
-function Meet() {
-  return (
-    <Frame id="meet" from="#f3f0ff" to="#fff4f8">
-      {/* transcript */}
-      <g transform="translate(40 50)">
-        <rect width="170" height="180" rx="14" fill="#fff" stroke="#e6e2f6" />
-        {[
-          ['a', 120], ['b', 90], ['a', 132], ['c', 76], ['b', 110],
-        ].map(([n, w], i) => (
-          <g key={i} transform={`translate(14 ${20 + i * 31})`}>
-            <circle cx="6" cy="6" r="6" fill={['#8b7cf6', '#3b6cf6', '#2bb8d6'][i % 3]} opacity=".7" />
-            <rect x="18" y="0" width="34" height="5" rx="2.5" fill="#12151c" opacity=".55" />
-            <rect x="18" y="10" width={w} height="5" rx="2.5" fill={i === 2 ? '#8b7cf6' : '#ece9f7'} opacity={i === 2 ? 0.55 : 1} />
-          </g>
-        ))}
-      </g>
-      {/* LLM node */}
-      <g transform="translate(240 140)">
-        <circle r="20" fill="#fff" stroke="#e6e2f6" />
-        <path d="M-7 -1 L0 -9 L7 -1 L0 7 Z" fill="#8b7cf6" />
-        <text y="40" textAnchor="middle" fontFamily="JetBrains Mono, monospace" fontSize="9" fill="#4a5263">JSON</text>
-      </g>
-      <path d="M212 140 H 218 M262 140 H 270" stroke="#8b7cf6" strokeWidth="1.5" />
-      {/* action items */}
-      <g transform="translate(276 50)">
-        {[
-          { t: 'Ship API draft', o: 'backend', d: 'Fri', done: true },
-          { t: 'Share eval report', o: 'ml-lead', d: 'Mon', done: false, late: true },
-          { t: 'Book demo slot', o: 'design', d: 'Wed', done: false },
-        ].map((a, i) => (
-          <g key={a.t} transform={`translate(0 ${i * 62})`}>
-            <rect width="168" height="52" rx="12" fill="#fff" stroke={a.late ? '#f3c0cf' : '#e6e2f6'} />
-            <rect x="12" y="16" width="18" height="18" rx="6" fill={a.done ? '#1fa89a' : '#fff'} stroke={a.done ? '#1fa89a' : '#cfd5e1'} />
-            {a.done && <path d="M16 25 l4 4 l7 -8" stroke="#fff" strokeWidth="2" fill="none" strokeLinecap="round" />}
-            <text x="40" y="23" fontFamily="Inter, sans-serif" fontSize="11" fontWeight="600" fill="#12151c">{a.t}</text>
-            <text x="40" y="38" fontFamily="JetBrains Mono, monospace" fontSize="9" fill="#7a8396">@{a.o} · due {a.d}</text>
-            {a.late && <circle cx="152" cy="14" r="4" fill="#e4577f" />}
-          </g>
-        ))}
-      </g>
-    </Frame>
-  )
-}
-
 function Earth() {
   return (
     <Frame id="earth" from="#e8f7f4" to="#eef3ff">
@@ -203,7 +159,7 @@ function Earth() {
   )
 }
 
-const MAP = { rag: Rag, iroc: Iroc, sih: Sih, meet: Meet, earth: Earth }
+const MAP = { rag: Rag, iroc: Iroc, sih: Sih, earth: Earth }
 
 export default function ProjectVisual({ kind }) {
   const C = MAP[kind]

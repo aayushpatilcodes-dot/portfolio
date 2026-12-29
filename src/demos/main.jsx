@@ -8,7 +8,6 @@ const DEMOS = {
   rag: lazy(() => import('./RagDemo')),
   iroc: lazy(() => import('./TerrainDemo')),
   sih: lazy(() => import('./CrowdDemo')),
-  meet: lazy(() => import('./MeetDemo')),
   earth: lazy(() => import('./EarthDemo')),
 }
 
