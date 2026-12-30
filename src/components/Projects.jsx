@@ -74,6 +74,11 @@ function ProjectCard({ p, index, onOpen }) {
             <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost px-4! py-2.5! text-[13px]!" >
               <GithubIcon className="h-4 w-4" /> Code<span className="sr-only"> for {p.name} on GitHub</span>
             </a>
+            {p.liveUrl && (
+              <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-ghost px-4! py-2.5! text-[13px]!">
+                <ExternalLink size={14} /> Full app<span className="sr-only">: {p.name} deployed</span>
+              </a>
+            )}
           </div>
         </div>
       </article>
@@ -191,6 +196,11 @@ function ProjectDialog({ p, onClose }) {
             <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost">
               <GithubIcon className="h-4 w-4" /> View repository <ExternalLink size={14} />
             </a>
+            {p.liveUrl && (
+              <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-ghost">
+                <ExternalLink size={14} /> Full deployed app
+              </a>
+            )}
           </div>
         </div>
       </motion.div>
