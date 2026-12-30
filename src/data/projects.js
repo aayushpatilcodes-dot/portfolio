@@ -101,10 +101,7 @@ export const projects = [
     id: 'earth',
     repo: 'darukaa-earth',
     url: `${GH}/darukaa-earth`,
-    demo: 'demos/earth/',
     liveUrl: 'https://darukaa-earth-two-psi.vercel.app',
-    demoNote:
-      'This page lets you create projects, draw sites and see their metrics. Data is saved only in your browser, and the metrics are simulated. The full project — real sign-in, a FastAPI backend and a PostGIS database — is deployed and linked below as "Full app".',
     name: 'Darukaa.Earth',
     tagline: 'Geospatial analytics for carbon & biodiversity projects',
     category: 'Full-Stack · Geospatial',

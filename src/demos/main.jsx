@@ -8,7 +8,6 @@ const DEMOS = {
   rag: lazy(() => import('./RagDemo')),
   iroc: lazy(() => import('./TerrainDemo')),
   sih: lazy(() => import('./CrowdDemo')),
-  earth: lazy(() => import('./EarthDemo')),
 }
 
 const id = document.body.dataset.demo

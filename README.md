@@ -91,7 +91,10 @@ GitHub Pages serves static files only, so each demo runs the core of its project
 | `demos/rag/` | PDF parsing, BM25 search, refusal of off-topic questions, page citations | Vector search, FastAPI backend |
 | `demos/iroc/` | The trained YOLOv8s terrain model on photos or camera | DINOv2 check, ROS 2, SLAM |
 | `demos/sih/` | YOLOv8n person detection and the 3×3 density map | Age and gender classifiers |
-| `demos/earth/` | Projects, polygon drawing, area and metric charts | Sign-in, FastAPI, PostGIS |
+
+Darukaa.Earth's card links straight to its real hosted app (Vercel + Neon Postgres/PostGIS)
+instead of a browser-only page, since the full project — sign-in, a FastAPI backend and a
+database — is deployed and free to try.
 
 The RAG demo can also call an LLM with the visitor's own Groq key. The key stays in the tab. Never commit a key to this repository: everything here is public.
 

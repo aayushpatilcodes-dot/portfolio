@@ -19,7 +19,6 @@ export default defineConfig({
         rag: page('demos/rag/index.html'),
         iroc: page('demos/iroc/index.html'),
         sih: page('demos/sih/index.html'),
-        earth: page('demos/earth/index.html'),
       },
     },
   },

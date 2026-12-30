@@ -65,16 +65,24 @@ function ProjectCard({ p, index, onOpen }) {
           </ul>
 
           <div className="mt-auto flex flex-wrap items-center gap-2 pt-6">
-            <a href={`${BASE}${p.demo}`} className="btn-primary px-4! py-2.5! text-[13px]!">
-              <Play size={14} /> Live demo<span className="sr-only">: {p.name}</span>
-            </a>
+            {p.demo ? (
+              <a href={`${BASE}${p.demo}`} className="btn-primary px-4! py-2.5! text-[13px]!">
+                <Play size={14} /> Live demo<span className="sr-only">: {p.name}</span>
+              </a>
+            ) : (
+              p.liveUrl && (
+                <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-primary px-4! py-2.5! text-[13px]!">
+                  <Play size={14} /> Live demo<span className="sr-only">: {p.name}</span>
+                </a>
+              )
+            )}
             <button type="button" onClick={() => onOpen(p)} className="btn-ghost px-4! py-2.5! text-[13px]!" aria-haspopup="dialog">
               Case study<span className="sr-only">: {p.name}</span> <ArrowUpRight size={15} />
             </button>
             <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost px-4! py-2.5! text-[13px]!" >
               <GithubIcon className="h-4 w-4" /> Code<span className="sr-only"> for {p.name} on GitHub</span>
             </a>
-            {p.liveUrl && (
+            {p.demo && p.liveUrl && (
               <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-ghost px-4! py-2.5! text-[13px]!">
                 <ExternalLink size={14} /> Full app<span className="sr-only">: {p.name} deployed</span>
               </a>
@@ -192,11 +200,19 @@ function ProjectDialog({ p, onClose }) {
           </ul>
 
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href={`${BASE}${p.demo}`} className="btn-primary"><Play size={15} /> Live demo</a>
+            {p.demo ? (
+              <a href={`${BASE}${p.demo}`} className="btn-primary"><Play size={15} /> Live demo</a>
+            ) : (
+              p.liveUrl && (
+                <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-primary">
+                  <Play size={15} /> Live demo
+                </a>
+              )
+            )}
             <a href={p.url} target="_blank" rel="noreferrer" className="btn-ghost">
               <GithubIcon className="h-4 w-4" /> View repository <ExternalLink size={14} />
             </a>
-            {p.liveUrl && (
+            {p.demo && p.liveUrl && (
               <a href={p.liveUrl} target="_blank" rel="noreferrer" className="btn-ghost">
                 <ExternalLink size={14} /> Full deployed app
               </a>
